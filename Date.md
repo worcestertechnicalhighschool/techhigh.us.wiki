@@ -1,0 +1,1 @@
+All pages need a date. date them according to when they were created.
