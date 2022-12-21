@@ -1,0 +1,1 @@
+Each markdown file has a parameter called layout. The layout should be according to the page that it is. For example each department page should use the "department-pages" layout. list of layouts can be found under _layouts. If a new layout is needed, check with Mr. Lebouef first.
