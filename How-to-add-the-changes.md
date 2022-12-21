@@ -1,0 +1,1 @@
+If you've made changes on your end. commit and push to your fork and make a pull request to the worcestertechnicalhighschool/techhigh.us Dev branch. Mr.Lebouef or someone else with access will merge it later on.
