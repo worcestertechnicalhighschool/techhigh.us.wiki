@@ -1,0 +1,1 @@
+All our faculty data comes from a google spread sheet. Its a csv file called faculty.csv in the techhigh folder. 
