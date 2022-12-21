@@ -1,0 +1,1 @@
+If you require any images go to our cloudinary account for webdev. the username and password is in the techhigh shared google drive
