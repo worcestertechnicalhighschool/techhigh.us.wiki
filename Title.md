@@ -1,0 +1,1 @@
+Title each page accordingly, some scripts rely on the page title to work correctly.
