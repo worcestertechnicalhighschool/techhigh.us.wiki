@@ -1,1 +1,0 @@
-Sections are used for each important section of a page due to the redundancy and risk of overusing divs. It also makes styling much easier.
