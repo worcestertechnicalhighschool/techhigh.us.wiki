@@ -70,7 +70,7 @@ Full cover cards are cards that have an image fully covering the card with the c
 
 Very similar to the full cover cards but the cards don't have titles or descriptions, only with buttons. 
 
-```css
+```scss
 &.card--technical-areas{
             // margin: 0;
             max-width: 550px;
