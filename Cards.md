@@ -81,6 +81,27 @@ Full cover cards are cards that have an image fully covering the card with the c
 
 Very similar to the full cover cards but the cards don't have titles or descriptions, only with buttons. 
 
+```html
+<div class="card card--academics">
+        <div class="image-container">
+          <img src="{{ acad.featured_image }}">
+        </div>
+        <div class="card-content">
+          <h2>{{ acad.title }}</h2>
+            <div class="shop-list">
+              {% assign acad_collection = acad.slug | replace: "-", "_" %}
+              {% for shop in site[acad_collection] %}
+                  <div>
+                  <a class="shop-links" href="{{ shop.url }}">{{ shop.title }}</a> 
+                  </div>
+                  
+              {% endfor %}
+              
+            </div>
+            <a class="btn btn--click" href="{{ acad.url }}">Learn More</a>
+        </div>
+      </div>
+```
 ```scss
 &.card--technical-areas{
             // margin: 0;
