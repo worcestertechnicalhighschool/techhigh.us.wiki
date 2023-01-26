@@ -61,6 +61,7 @@ Full cover cards are cards that have an image fully covering the card with the c
             background-color: rgba(0,0,0,0.7);
             transition: $soft;
         }
+}
 ```
 
 ![image](https://user-images.githubusercontent.com/83359955/214884476-a85f4592-d537-42ae-ab0f-987d8c129d47.png)
@@ -68,6 +69,26 @@ Full cover cards are cards that have an image fully covering the card with the c
 ## card--technical-areas
 
 Very similar to the full cover cards but the cards don't have titles or descriptions, only with buttons. 
+
+```css
+&.card--technical-areas{
+            // margin: 0;
+            max-width: 550px;
+            height: 370px;
+            padding: 50px;
+
+            .card-content{
+                min-height: 200px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                .btn--ghost {
+                    font-size: 1em;
+                }
+            }
+        }
+```
 ![image](https://user-images.githubusercontent.com/83359955/214914929-e4ae2b6e-5819-4817-8d79-f25333bc3c56.png)
 
 
