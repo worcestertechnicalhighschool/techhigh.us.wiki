@@ -6,9 +6,40 @@ Every set of cards should have a card container section that holds the cards. Ev
 # card--full-cover
 Full cover cards are cards that have an image fully covering the card with the card content being on top of the image and hover effect. This is used on the landing/front page as well as the academy pages.
 
+```css
+&.card--full-cover {
+        padding: 50px 0;
+        img{
+            position: absolute;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center center;
+            transition: $soft;
+            
+        }
+        &:hover {
+            img {
+                transform:scale(1.1)
+            }
+            &::before {
+                background-color: rgba(0,0,0,0.4);
+            }
+        }
+```
+
 # card--technical-areas
 
 Very similar to the full cover cards but the cards don't have titles or descriptions, only with buttons. 
+
+
+# card--faculty
+
+
+
 ![image](https://user-images.githubusercontent.com/83359955/214884476-a85f4592-d537-42ae-ab0f-987d8c129d47.png)
 ![image](https://user-images.githubusercontent.com/83359955/214884657-921d9020-cbd8-4546-b65e-4b26c85eb6d5.png)
 ![image](https://user-images.githubusercontent.com/83359955/214884731-79db6310-fdb8-419a-8042-7cb8b7b6c526.png)
