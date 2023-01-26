@@ -11,7 +11,7 @@ Every set of cards should have a card container section that holds the cards. Ev
 # card--full-cover
 Full cover cards are cards that have an image fully covering the card with the card content being on top of the image and hover effect. This is used on the landing/front page and a variation of full cover cards are used on the shop academy pages.
 
-```css
+```scss
 &.card--full-cover {
         padding: 50px 0;
         img{
