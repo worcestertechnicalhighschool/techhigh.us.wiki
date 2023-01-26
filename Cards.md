@@ -11,6 +11,17 @@ Every set of cards should have a card container section that holds the cards. Ev
 # card--full-cover
 Full cover cards are cards that have an image fully covering the card with the card content being on top of the image and hover effect. This is used on the landing/front page and a variation of full cover cards are used on the shop academy pages.
 
+```html
+<div class="card card--full-cover">
+        <img src="https://wordpress.techhigh.us/wp-content/uploads/2022/03/about-picture-2.jpg" alt="Admissions">
+        <div class="card-content">
+          <h2 class="card-title">Admission</h2>
+          <p class="card-description">Interested in applying?</p>
+          <a class="btn btn--ghost" href="/learn-more/admissions/">Apply here!</a>
+        </div>
+      </div>
+```
+
 ```scss
 &.card--full-cover {
         padding: 50px 0;
