@@ -1,4 +1,4 @@
-Cards are utilized to present data or to serve as a more interesting button. There are cards for faculty, academics, and transitions to other pages. 
+Cards are utilized to present data or to serve as a more interesting button. There are cards for faculty, academics, technical areas, and transitions to other pages. 
 
 Every set of cards should have a card container section that holds the cards. Every card is made up of an image with a hover effect, and the card's content which consists of the card's title and it's description.
 
