@@ -9,7 +9,9 @@ Welcome to the techhigh.us wiki!
 # FAQ/Common Problems
 
 **Could not locate Gemfile or .bundle/ directory**
-Make sure you're in the correct directory. 
-**Example**
-C:\Desktop\techhigh\techhigh.us 
-You would have to cd into techhigh.us.
+
+Make sure you're in the correct directory. For example: C:\Desktop\techhigh\techhigh.us 
+
+You would have to cd into techhigh.us in order to access the Gemfile to run the site.
+
+
