@@ -14,7 +14,9 @@ Click "GIT bash here" and you should see a GIT bash console open up. Type ```git
 
 # FAQ/Common Problems
 
-### How 
+### How do I add my changes?
+
+Once you've completed your changes commit and push them to your repo's dev branch and make a pull request to the techhigh dev branch. Have someone look over your changes to avoid conflicts and possible mistakes before the pull request is merged.
 
 ### Could not locate Gemfile or .bundle/ directory
 
@@ -22,4 +24,5 @@ Make sure you're in the correct directory. For example: C:\Desktop\techhigh\tech
 
 You would have to cd into techhigh.us in order to access the Gemfile to run the site.
 
+### 
 
