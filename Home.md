@@ -2,13 +2,21 @@ Welcome to the techhigh.us wiki!
 
 # How To Get Started
 
-1. Create a fork of the techhigh.us repo then clone your forked repository into VS Code.
-2. Go on the [Jekyll website](https://jekyllrb.com/docs/) and follow steps 1 and 2 to get all the prerequisites and install the jeykll and bundler gems. You will have to install webrick manually since we use the latest version of Ruby.
-3. After installing the jekyll, bundler, and webrick gems run ```bundle exec jekyll serve``` You will always need to run this in order to start your local site.
+First things first, go to [this website](https://jekyllrb.com/docs/installation/windows/) and follow the step by step instructions (use the newest version of the ruby installer with the devkit).
+
+Next, you need to make a fork of this repository for your own use, either make a new folder or use an existing one to clone the repository to your computer. 
+
+Before you continue make sure the git bash is installed, install it [here](https://git-scm.com/downloads)
+
+To clone the repository, go to your fork, click the dropdown on the green "code" button, copy the link. After you copy the link you need to go into a folder where you storing this project and right click. 
+
+Click "GIT bash here" and you should see a GIT bash console open up. Type ```git clone <link>``` where <link> is the link to your repository. This should get you a folder on your computer with the project, which you can then open with VS Code. To get the website running on your computer, type ```bundle exec jekyll serve``` which will start the website locally.  
 
 # FAQ/Common Problems
 
-**Could not locate Gemfile or .bundle/ directory**
+### How 
+
+### Could not locate Gemfile or .bundle/ directory
 
 Make sure you're in the correct directory. For example: C:\Desktop\techhigh\techhigh.us 
 
