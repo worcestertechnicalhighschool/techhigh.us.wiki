@@ -120,6 +120,91 @@ Academy cards are full cover cards that have their card content blank and have a
 
 ![image](https://user-images.githubusercontent.com/83359955/215105491-ec2c949a-57cb-46c0-88ba-d411e93de559.png)
 
+## card--student-life
+
+The student-life cards are very similar to the full cover cards with the key difference being that there's no button. The card content is above the image that enlarges instead of fading in. The entire card was made clickable in place of the button. (This was done for more convenience when navigating on mobile.)
+
+```html
+      <a href="{{ sub.url }}">
+        <div class="card card--student-life" >
+          <div class="image-container">
+            <img src="{{ sub.featured_image }}">
+          </div>
+          <div class="card-content">
+            <h2>{{ sub.title }}</h2>
+            <p>{{ sub.excerpt }}</p>
+          </div>
+        </div>
+      </a>
+```
+
+```scss
+    &.card--student-life {
+        color: $white;
+        width: 425px;
+        height: 350px;
+        margin: 10px;
+
+        h2 {
+            position: relative;
+            color: $white;
+            font-size: 2em;
+            text-align: left;
+            display: inline-block;
+            &::before{
+                transition: $soft;
+                content: "";
+                width: 100%;
+                height: 3px;
+                background-color: $white;
+                position: absolute;
+                display: block;
+                left: 0;
+                bottom: 0;
+                transform: scaleX(0);
+            }
+            &:hover::before{
+                transform: scaleX(1);
+            }
+        }
+        .card-content{
+            position: absolute;
+            bottom: 0px;
+            text-align: left;
+            padding: 20px;
+            padding-top: 40px;
+            text-shadow: 0 0 8px black;
+            height: 70%;
+            background-color: rgba(0,0,0,0.6);
+            height: 100%;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .image-container{
+            width: 425px;
+            height: 350px;
+        }
+
+        img {
+            transition: $soft;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        
+        }
+        &:hover {
+            img {
+                transform:scale(1.1)
+            }
+        }
+    }
+```
+
+![image](https://user-images.githubusercontent.com/83359955/215107827-3d71bd27-b032-4b1a-bbe1-cd8044297fec.png)
+
 
 # card--academics
 
