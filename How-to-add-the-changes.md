@@ -1,1 +1,0 @@
-Once you've completed your changes commit and push them to your repo's dev branch and make a pull request to the techhigh dev branch. Have someone look over your changes to avoid conflicts and possible mistakes before the pull request is merged.
