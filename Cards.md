@@ -3,7 +3,7 @@ Cards are utilized to present data or to serve as a more interesting button. The
 
 Every set of cards should have a card container section that holds the cards. Every card is made up of an image with a hover effect, and the card's content which consists of the card's title, it's description, and a button.
 
-```css
+```scss
 .card-container {
     display: flex;
     justify-content: space-evenly;
