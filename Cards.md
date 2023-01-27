@@ -94,9 +94,105 @@ Full cover cards are cards that have an image fully covering the card with the c
 
 ![image](https://user-images.githubusercontent.com/83359955/214884476-a85f4592-d537-42ae-ab0f-987d8c129d47.png)
 
-## card--academics
+# card--academics
 
+```scss
+    &.card--academics{
+        display: flex;
+        // margin: 0 10px;
+        flex-direction: column;
+        max-width: 265px;
+        min-height: 500px;
+        background-color: $lighter_grey;
+        padding: 0;
 
+        
+        &:hover {
+            img {
+                transform: scale(1.2);
+            }
+            .image-container::before {
+                background-color: rgba(0,0,0,0.4);
+
+            }
+        }
+
+        .image-container {
+            width: 265px;
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+            &::before {
+                content: '';
+                width: 100%;
+                height: 100%;
+                left: 0;
+                top: 0;
+                position: absolute;
+                background-color: rgba(0,0,0,0);
+                z-index: 4;
+                transition: $soft;
+            }
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+            object-position: center;
+            transition: $soft;
+        }
+
+        .card-content{
+            text-align: center;
+            flex-grow: 1;
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            height: 100%;
+            padding: 10px;
+            padding-bottom: 20px;
+            
+            h2 {
+                margin: 0;
+            }
+            p {
+                margin: 0;
+            }
+            min-height:200px;
+            .btn {
+                margin: 0 auto;
+            }
+            .shop-links {
+                font-size: .7em;    
+                display: inline-block;
+                position: relative;
+                color: black;
+                padding: 5px 10px;
+                &::before{
+                    background-color: gray;
+                    content: "";
+                    position: absolute;
+                    left: 0;
+                    top: 0;
+                    width: 100%;
+                    height: 100%;
+                    transition: $soft;
+                    transform: scaleX(0);
+                    z-index: -1;
+                    border-radius: 15px;
+                }
+                &:hover {
+                    text-decoration:none;
+                }   
+            }
+            a:hover::before{
+                transform: scaleX(100%);
+                }
+
+        }
+    }
+```
 
 ```html
         <div class="card card--academics">
