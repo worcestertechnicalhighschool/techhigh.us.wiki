@@ -12,6 +12,8 @@ To clone the repository, go to your fork, click the dropdown on the green "code"
 
 Click "GIT bash here" and you should see a GIT bash console open up. Type ```git clone <link>``` where <link> is the link to your repository. This should get you a folder on your computer with the project, which you can then open with VS Code. To get the website running on your computer, type ```bundle exec jekyll serve``` which will start the website locally.  
 
+**Good luck and don't forget to always sync your repo!**
+
 # FAQ/Common Problems
 
 ### How do I add my changes?
