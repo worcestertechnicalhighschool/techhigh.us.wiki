@@ -210,7 +210,7 @@ Academics cards are made up of an image, the card's title, its description, and 
 ```scss
 
 ```
-![image](https://user-images.githubusercontent.com/83359955/214914929-e4ae2b6e-5819-4817-8d79-f25333bc3c56.png)
+![image](https://user-images.githubusercontent.com/83359955/214884731-79db6310-fdb8-419a-8042-7cb8b7b6c526.png)
 
 
 # card--faculty
@@ -249,4 +249,4 @@ Faculty cards are unlike any of the previous cards. They're the only cards witho
     }
 ```
 ![image](https://user-images.githubusercontent.com/83359955/214884657-921d9020-cbd8-4546-b65e-4b26c85eb6d5.png)
-![image](https://user-images.githubusercontent.com/83359955/214884731-79db6310-fdb8-419a-8042-7cb8b7b6c526.png)
+
