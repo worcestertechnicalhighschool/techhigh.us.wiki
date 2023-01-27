@@ -128,7 +128,7 @@ Very similar to the full cover cards but the cards don't have titles or descript
 
 Faculty cards are unlike any of the previous cards. They're the only cards without hover effects and have classes in addition to the regular card-title and card-description.
 ```html
-<div class="staff"> <!--for each individual staff-->
+              <div class="staff"> <!--for each individual staff-->
                 <img src="{{ faculty.image_url }}" alt='{{ faculty.first_name }} {{faculty.last_name}}'> <!--Their image-->
                 <p class="name card-title">{{ faculty.first_name }} {{ faculty.last_name }}</p> <!--their name-->
                 <p class="title card-description">{{ faculty.title }}</p><!--Their staff role/title-->
