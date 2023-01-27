@@ -4,8 +4,25 @@ Cards are utilized to present data or to serve as a more interesting button. The
 Every set of cards should have a card container section that holds the cards. Every card is made up of an image with a hover effect, and the card's content which consists of the card's title, it's description, and a button.
 
 ```css
+.card-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-basis: 25%;
+    flex-grow: 3;
+    
+}
 
-
+.card{
+    overflow: hidden;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: auto;
+    max-width: 450px;
+}
 ```
 
 # card--full-cover
@@ -77,49 +94,26 @@ Full cover cards are cards that have an image fully covering the card with the c
 
 ![image](https://user-images.githubusercontent.com/83359955/214884476-a85f4592-d537-42ae-ab0f-987d8c129d47.png)
 
-## card--technical-areas
+## card--academics
 
-Very similar to the full cover cards but the cards don't have titles or descriptions, only with buttons. 
+
 
 ```html
-<div class="card card--academics">
-        <div class="image-container">
-          <img src="{{ acad.featured_image }}">
+        <div class="card card--academics">
+          <div class="image-container">
+            <img src="{{ sub.featured_image }}">
+          </div>
+          <div class="card-content">
+            <h2>{{ sub.title }}</h2>
+            {% if sub.description %}
+              <p>{{ sub.description }}</p>
+            {% endif %}
+            <a class="btn btn--click" href="{{ sub.url }}">Learn More</a>
+          </div>
         </div>
-        <div class="card-content">
-          <h2>{{ acad.title }}</h2>
-            <div class="shop-list">
-              {% assign acad_collection = acad.slug | replace: "-", "_" %}
-              {% for shop in site[acad_collection] %}
-                  <div>
-                  <a class="shop-links" href="{{ shop.url }}">{{ shop.title }}</a> 
-                  </div>
-                  
-              {% endfor %}
-              
-            </div>
-            <a class="btn btn--click" href="{{ acad.url }}">Learn More</a>
-        </div>
-      </div>
 ```
 ```scss
-&.card--technical-areas{
-            // margin: 0;
-            max-width: 550px;
-            height: 370px;
-            padding: 50px;
 
-            .card-content{
-                min-height: 200px;
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                justify-content: center;
-                .btn--ghost {
-                    font-size: 1em;
-                }
-            }
-        }
 ```
 ![image](https://user-images.githubusercontent.com/83359955/214914929-e4ae2b6e-5819-4817-8d79-f25333bc3c56.png)
 
