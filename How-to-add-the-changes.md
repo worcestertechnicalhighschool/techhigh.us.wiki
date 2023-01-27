@@ -1,1 +1,1 @@
-If you've made changes on your end. commit and push to your fork and make a pull request to the worcestertechnicalhighschool/techhigh.us Dev branch. Mr.Lebouef or someone else with access will merge it later on.
+Once you've completed your changes commit and push them to your repo's dev branch and make a pull request to the techhigh dev branch. Have someone look over your changes to avoid conflicts and possible mistakes before the pull request is merged.
