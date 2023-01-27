@@ -137,7 +137,7 @@ Faculty cards are unlike any of the previous cards. They're the only cards witho
 ```
 
 ```scss
-&.card--faculty{
+    &.card--faculty{
         
         padding: 50px 0;
         text-align: center;
