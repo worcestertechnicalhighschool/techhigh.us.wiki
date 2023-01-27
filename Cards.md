@@ -95,6 +95,8 @@ Full cover cards are cards that have an image fully covering the card with the c
 
 # card--academics
 
+Academics cards are made up of an image, the card's title, its description, and a button. The difference is that these are all presented in a column instead of having the image and button be the focus of the card.
+
 ```scss
     &.card--academics{
         display: flex;
