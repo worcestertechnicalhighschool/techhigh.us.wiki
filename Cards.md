@@ -126,5 +126,38 @@ Very similar to the full cover cards but the cards don't have titles or descript
 
 # card--faculty
 
+Faculty cards are unlike any of the previous cards. They're the only cards without hover effects and have classes in addition to the regular card-title and card-description.
+```html
+<div class="staff"> <!--for each individual staff-->
+                <img src="{{ faculty.image_url }}" alt='{{ faculty.first_name }} {{faculty.last_name}}'> <!--Their image-->
+                <p class="name card-title">{{ faculty.first_name }} {{ faculty.last_name }}</p> <!--their name-->
+                <p class="title card-description">{{ faculty.title }}</p><!--Their staff role/title-->
+                <p class="email card-description"><a href="mailto:{{ faculty.email }}">{{ faculty.email }}</a></p> <!--their email-->
+              </div>
+```
+
+```scss
+&.card--faculty{
+        
+        padding: 50px 0;
+        text-align: center;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        width: 350px;
+        margin: auto;
+        img{
+            border-radius: 40px;
+        }
+        .card-title{
+            font-weight: bold;
+        }
+        .staff img {
+            width: 240px;
+            height: 320px;
+            object-fit: cover;
+        }
+    }
+```
 ![image](https://user-images.githubusercontent.com/83359955/214884657-921d9020-cbd8-4546-b65e-4b26c85eb6d5.png)
 ![image](https://user-images.githubusercontent.com/83359955/214884731-79db6310-fdb8-419a-8042-7cb8b7b6c526.png)
