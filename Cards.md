@@ -93,6 +93,13 @@ Full cover cards are cards that have an image fully covering the card with the c
 
 ![image](https://user-images.githubusercontent.com/83359955/214884476-a85f4592-d537-42ae-ab0f-987d8c129d47.png)
 
+## card--academy
+
+Academy cards are full cover cards that have their card content blank and have a specific size for the shop academy pages.
+
+![image](https://user-images.githubusercontent.com/83359955/215105491-ec2c949a-57cb-46c0-88ba-d411e93de559.png)
+
+
 # card--academics
 
 Academics cards are made up of an image, the card's title, its description, and a button. The difference is that these are all presented in a column instead of having the image and button be the focus of the card. They're primarily used on the academics and technical areas pages.
