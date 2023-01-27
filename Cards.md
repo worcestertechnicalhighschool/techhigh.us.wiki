@@ -97,6 +97,27 @@ Full cover cards are cards that have an image fully covering the card with the c
 
 Academy cards are full cover cards that have their card content blank and have a specific size for the shop academy pages.
 
+```html
+      <div class="card card--full-cover card--academy">
+        <img src="{{ shop.featured_image }} ">
+        <div class="card-content">
+            <a class="btn btn--ghost" href="{{ shop.url }}"> {{ shop.title }} </a>
+        </div>
+      </div>
+```
+
+```scss
+    &.card--academy {
+        height: 300px;
+        max-width: 410px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin: 10px;
+    }
+```
+
 ![image](https://user-images.githubusercontent.com/83359955/215105491-ec2c949a-57cb-46c0-88ba-d411e93de559.png)
 
 
