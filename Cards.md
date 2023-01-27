@@ -75,7 +75,6 @@ Full cover cards are cards that have an image fully covering the card with the c
                 text-transform: capitalize;
                 font-size: 1.5em;
             }
-            
         }
 
         &::before {
@@ -188,7 +187,6 @@ Full cover cards are cards that have an image fully covering the card with the c
             a:hover::before{
                 transform: scaleX(100%);
                 }
-
         }
     }
 ```
