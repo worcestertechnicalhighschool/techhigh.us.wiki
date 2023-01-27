@@ -99,7 +99,6 @@ Full cover cards are cards that have an image fully covering the card with the c
 ```scss
     &.card--academics{
         display: flex;
-        // margin: 0 10px;
         flex-direction: column;
         max-width: 265px;
         min-height: 500px;
