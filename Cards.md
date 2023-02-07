@@ -210,6 +210,21 @@ The student-life cards are very similar to the full cover cards with the key dif
 
 Academics cards are made up of an image, the card's title, its description, and a button. The difference is that these are all presented in a column instead of having the image and button be the focus of the card. They're primarily used on the academics and technical areas pages.
 
+```html
+        <div class="card card--academics">
+          <div class="image-container">
+            <img src="{{ sub.featured_image }}">
+          </div>
+          <div class="card-content">
+            <h2>{{ sub.title }}</h2>
+            {% if sub.description %}
+              <p>{{ sub.description }}</p>
+            {% endif %}
+            <a class="btn btn--click" href="{{ sub.url }}">Learn More</a>
+          </div>
+        </div>
+```
+
 ```scss
     &.card--academics{
         display: flex;
@@ -306,23 +321,6 @@ Academics cards are made up of an image, the card's title, its description, and 
     }
 ```
 
-```html
-        <div class="card card--academics">
-          <div class="image-container">
-            <img src="{{ sub.featured_image }}">
-          </div>
-          <div class="card-content">
-            <h2>{{ sub.title }}</h2>
-            {% if sub.description %}
-              <p>{{ sub.description }}</p>
-            {% endif %}
-            <a class="btn btn--click" href="{{ sub.url }}">Learn More</a>
-          </div>
-        </div>
-```
-```scss
-
-```
 ![image](https://user-images.githubusercontent.com/83359955/214884731-79db6310-fdb8-419a-8042-7cb8b7b6c526.png)
 ![image](https://user-images.githubusercontent.com/83359955/215098236-bb85c5cc-834c-4586-901e-b84dd5a21685.png)
 
