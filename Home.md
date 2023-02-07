@@ -20,6 +20,10 @@ Click "GIT bash here" and you should see a GIT bash console open up. Type ```git
 
 Once you've completed your changes commit and push them to your repo's dev branch and make a pull request to the techhigh dev branch. Have someone look over your changes to avoid conflicts and possible mistakes before the pull request is merged.
 
+### What's the best way to do this?
+
+Usually, you should go with the simplest and most logical option but if you're still confused ask for help.
+
 ### Could not locate Gemfile or .bundle/ directory
 
 Make sure you're in the correct directory. For example: C:\Desktop\techhigh\techhigh.us 
