@@ -1,7 +1,8 @@
 All our faculty data comes from a google spread sheet. Its a csv file called faculty.csv in the techhigh folder. 
 
-<div class="faculty-list"><!--"faculty-list" encapsules all the faculty cards-->
-  <!--<h2>{{ site.data.faculty[0].department }}</h2> | Brings and shows the first department name, ignore the comment before the | -->
+
+`<div class="faculty-list"><!--"faculty-list" encapsules all the faculty cards-->
+      <h2>{{ site.data.faculty[0].department }}</h2> <!--Brings and shows the first department name-->
       <section class="faculty_department"> <!--Makes a section of the faculty members under ^^^ department-->
 
         {% for faculty in site.data.faculty %} <!--This for loop goes through all the faculty memebers-->
@@ -32,4 +33,4 @@ All our faculty data comes from a google spread sheet. Its a csv file called fac
         {% endfor %}
 
       </section> <!--closses the last department section-->
-    </div><!--This div connects to "faculty-list"-->
+    </div><!--This div connects to "faculty-list"-->`
