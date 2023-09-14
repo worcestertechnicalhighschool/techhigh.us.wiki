@@ -4,8 +4,8 @@
 
 Before you start coding for the day or contribute anything, you should check your fork to make sure it's up to sync, if it is then you can get to coding. 
 If your fork is not up to sync, press the Sync fork button and then the Update branch button.
-[A screenshot of the top of the fork page, with the Sync fork button being boxed in red.](https://github.com/worcestertechnicalhighschool/techhigh.us/assets/70918304/8a5b1781-8179-4959-a8c8-b95dc72f1128)
-[A screenshot of the submenu under the Sync fork button, the green Update branch button being boxed in red.](https://github.com/worcestertechnicalhighschool/techhigh.us/assets/70918304/066a122b-143c-46da-b381-1681d1859bfd)
+![A screenshot of the top of the fork page, with the Sync fork button being boxed in red.](https://github.com/worcestertechnicalhighschool/techhigh.us/assets/70918304/8a5b1781-8179-4959-a8c8-b95dc72f1128)
+![A screenshot of the submenu under the Sync fork button, the green Update branch button being boxed in red.](https://github.com/worcestertechnicalhighschool/techhigh.us/assets/70918304/066a122b-143c-46da-b381-1681d1859bfd)
 After you've synced your fork, you'll need to input two things to your terminal before you're ready:
 git fetch
 git pull
