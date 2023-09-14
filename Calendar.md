@@ -1,0 +1,1 @@
+In case you ever need to work on the calendar, the documentation is [here](https://fullcalendar.io/), we use this plugin for our calendar.
