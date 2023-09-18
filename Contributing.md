@@ -17,8 +17,8 @@ After this, you're ready to work!
 
 Once your dev environment is set up and you're caught up with recent pull requests you're ready to code!
 After coding, you'll need to commit your changes and make a pull request. To do this, type the following commands:
-git add .
-git commit -m "comment"
+- git add .
+- git commit -m "comment"
 You can keep working if you've only fixed a typo or done something small, however, big changes need to be pushed.
-git push origin dev
+- git push origin dev
 Make the pull request by going to the tab labeled "pull request" in your repository and submit a new pull request!
