@@ -21,5 +21,5 @@ After coding, you'll need to commit your changes and make a pull request. To do 
 - git add .
 - git commit -m "comment"
 <br>You can keep working if you've only fixed a typo or done something small, however, big changes need to be pushed.
-- git push origin dev
+- git push origin [branch name]
 <br>Make the pull request by going to the tab labeled "pull request" in your repository and submit a new pull request!
